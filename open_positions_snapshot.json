@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "open": {
     "RIMK1209": [
       "ACME SOLAR HOLDINGS",
@@ -106,14 +106,17 @@
       "TITAGARH RAIL SYSTEMS",
       "TONBO IMAGING INDIA",
       "TRANS & RECTI.",
+      "TRANSPORT CORP OF INDIA",
       "UCO BANK",
       "UNIMECH AEROSPACE N MFG L",
       "VIKRAM SOLAR",
       "VIYASH SCIENTIFIC",
       "WAAREE ENERGIES",
+      "WATERWAYS LEISURE TOUR L",
       "WHIRLPOOL INDIA",
       "WIPRO",
       "ZAGGLE PREPA OCEAN SER L",
+      "ZEN TECHNOLOGIES",
       "ZENSAR TECHNOLOGIES"
     ],
     "RIMK1215": [
@@ -146,9 +149,9 @@
       "WIPRO"
     ],
     "RIMK1248": [
-      "A-ONE STEELS INDIA",
       "AARTI INDUSTRIES",
       "ACME SOLAR HOLDINGS",
+      "ADANI PORT & SEZ",
       "ADITYA INFOTECH",
       "APL APOLLO TUBES",
       "ASHOK LEYLAND",
@@ -199,7 +202,6 @@
       "RAYMOND",
       "REDINGTON",
       "RELIANCE INDUSTRIES",
-      "SAI LIFE SCIENCES",
       "SBI FUNDS MANAGEMENT",
       "SHIPROCKET",
       "SOLAR INDUSTRIES (I)",
